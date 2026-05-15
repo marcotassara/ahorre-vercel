@@ -1,8 +1,8 @@
 export type CreateTransactionInput = {
   amount: number;
   type: "INCOME" | "EXPENSE";
-  categoryId?: string;
-  budgetId?: string;
-  description?: string;
-  date?: string;
+  categoryId?: string | undefined;
+  budgetId?: string | undefined;
+  description?: string | undefined;
+  date?: string | undefined;
 };
