@@ -1,0 +1,26 @@
+{
+  "name": "ahorre-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "prisma:generate": "turbo run prisma:generate",
+    "prisma:migrate": "npx prisma migrate dev --schema=packages/database/prisma/schema.prisma",
+    "prisma:studio": "npx prisma studio --schema=packages/database/prisma/schema.prisma"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.3",
+    "typescript": "^5.8.2"
+  },
+  "overrides": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19"
+  },
+  "engines": { "node": ">=20.0.0" },
+  "packageManager": "npm@10.0.0"
+}
