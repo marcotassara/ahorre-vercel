@@ -1,4 +1,7 @@
-import { describe, it, expect } from "vitest";
+import { describe, it, expect, vi } from "vitest";
+
+vi.mock("@ahorre/database", () => ({ prisma: {} }));
+
 import { getBudgetPeriodRange } from "../services/transactions.service";
 
 describe("getBudgetPeriodRange", () => {
